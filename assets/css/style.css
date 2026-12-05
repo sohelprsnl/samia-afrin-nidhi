@@ -1191,3 +1191,8 @@ footer h2.fh { color: #fff; font-size: .95rem; font-weight: 600; letter-spacing:
   .att-thumbs { top: 56px; }
   .att-thumbs a { width: 84px; }
 }
+
+/* Supervisor photo row (study page) */
+.sup-row { display: flex; gap: 14px; align-items: center; }
+.sup-row img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--gold); }
+.sup-row p { margin: 0; }

@@ -1229,3 +1229,13 @@ footer h2.fh { color: #fff; font-size: .95rem; font-weight: 600; letter-spacing:
 .att-ok { display: inline-block; margin-left: 8px; font-family: var(--font-mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); background: var(--gold); border-radius: 4px; padding: 2px 7px; vertical-align: 2px; }
 .att-dates-note { margin-top: 14px; color: var(--text-muted); font-size: .88rem; }
 @media (max-width: 600px) { .att-dates li { grid-template-columns: 1fr; gap: 4px; } }
+
+/* Attachment defense schedule */
+.att-sched { margin-top: 34px; max-width: 860px; background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: var(--radius); padding: 20px 22px; }
+.att-sched-h { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+.att-sched-h .att-ok { margin-left: 0; }
+.att-sched-g { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.att-sv { margin: 6px 0 0; color: var(--text-strong); font-weight: 600; font-size: .95rem; }
+.att-ss { margin: 2px 0 0; color: var(--text-muted); font-size: .85rem; }
+@media (max-width: 860px) { .att-sched-g { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .att-sched-g { grid-template-columns: 1fr; } }

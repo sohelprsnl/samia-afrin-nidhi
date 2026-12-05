@@ -1239,3 +1239,13 @@ footer h2.fh { color: #fff; font-size: .95rem; font-weight: 600; letter-spacing:
 .att-ss { margin: 2px 0 0; color: var(--text-muted); font-size: .85rem; }
 @media (max-width: 860px) { .att-sched-g { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 480px) { .att-sched-g { grid-template-columns: 1fr; } }
+
+/* Designer credit block, above the footer bottom bar. */
+footer .credit-blk { display: flex; align-items: center; gap: 18px; padding: 22px 0; margin-bottom: 4px; border-top: 1px solid rgba(255,255,255,.1); }
+footer .credit-blk img { width: 84px; height: auto; aspect-ratio: 690 / 798; object-fit: contain; border-radius: 8px; border: 1px solid rgba(201,162,39,.45); display: block; }
+footer .credit-blk p { margin: 0; }
+footer .credit-k { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: #7f998c; margin-bottom: 4px !important; }
+footer .credit-n { color: #fff; font-weight: 600; font-size: 1rem; letter-spacing: -.01em; }
+footer .credit-r { color: #93ab9e; font-size: .84rem; }
+footer a.credit-l { display: inline-block; margin: 4px 0 0; padding: 0; min-height: 0; font-size: .82rem; color: var(--gold-soft, #d8b74a); border-bottom: 1px solid rgba(201,162,39,.35); }
+footer a.credit-l:hover { color: #fff; }

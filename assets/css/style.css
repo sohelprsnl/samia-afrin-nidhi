@@ -1253,7 +1253,8 @@ footer h2.fh { color: #fff; font-size: .95rem; font-weight: 600; letter-spacing:
 .ai-tools a::after { content: " \2192"; color: var(--ai-teal); }
 
 /* ---- Samia additions: CSP-safe stagger index, static tool chips, myAi card ---- */
-.cx .i0 { --i: 0; } .cx .i1 { --i: 1; } .cx .i2 { --i: 2; } .cx .i3 { --i: 3; }
+.cx .i0 { --i: 0; } .cx .i1 { --i: 1; } .cx .i2 { --i: 2; } .cx .i3 { --i: 3; } .cx .i4 { --i: 4; } .cx .i5 { --i: 5; } .cx .i6 { --i: 6; } .cx .i7 { --i: 7; }
+.cx-path.split { --split: 76.6%; }
 .ai-tools span { display: inline-block; font-family: var(--font-mono); font-size: .68rem; letter-spacing: .04em; color: #f6ead0; border: 1px solid rgba(217,180,106,.4); background: rgba(217,180,106,.08); border-radius: 5px; padding: 3px 8px; }
 .cx-more-body .cx-stack { position: static; width: 156px; margin-top: 12px; }
 .ai-page .ai-sec .card .ai-mod + h3 { margin-top: 10px; }
